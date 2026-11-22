@@ -64,7 +64,7 @@ async function runTests() {
     const mockDoc = {
       _id: 'mock_log_' + Math.random().toString(36).substr(2, 9),
       ...doc,
-      save: async function() { return this; }
+      save: async function () { return this; }
     };
     createdLogs.push(mockDoc);
     return mockDoc;
@@ -333,7 +333,7 @@ async function runTests() {
           ]
         }
       },
-      save: async function() { return this; }
+      save: async function () { return this; }
     };
     createdLogs.push(oldFailedLog);
 
